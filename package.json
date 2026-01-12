@@ -1,5 +1,5 @@
 {
-  "name": "@iflow-mcp/pvinis-playwright-stealth-mcp-server",
+  "name": "iflow-mcp-pvinis-playwright-stealth",
   "version": "1.0.4",
   "description": "Model Context Protocol servers for Playwright (with stealth)",
   "license": "MIT",
